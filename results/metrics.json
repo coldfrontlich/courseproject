@@ -1,0 +1,8 @@
+{
+  "baseline_tfidf_lr": {
+    "accuracy": 0.8945,
+    "macro_f1": 0.8945,
+    "train_time_s": 6.9,
+    "infer_ms_per_sample": 0.14
+  }
+}
