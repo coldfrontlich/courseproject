@@ -24,5 +24,33 @@
     "infer_ms_per_sample": 0.6,
     "n_train": 8000,
     "n_test": 2000
+  },
+  "ollama_qwen0.5b_fp16": {
+    "accuracy": 0.928,
+    "macro_f1": 0.9279,
+    "sec_per_sample": 0.049,
+    "memory_gb": 1.1,
+    "n_test": 500
+  },
+  "ollama_qwen0.5b_q8": {
+    "accuracy": 0.936,
+    "macro_f1": 0.936,
+    "sec_per_sample": 0.048,
+    "memory_gb": 0.6,
+    "n_test": 500
+  },
+  "ollama_qwen0.5b_q4": {
+    "accuracy": 0.924,
+    "macro_f1": 0.924,
+    "sec_per_sample": 0.051,
+    "memory_gb": 0.47,
+    "n_test": 500
+  },
+  "ollama_qwen1.5b_q4": {
+    "accuracy": 0.93,
+    "macro_f1": 0.9297,
+    "sec_per_sample": 0.141,
+    "memory_gb": 1.2,
+    "n_test": 500
   }
 }
