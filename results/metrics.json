@@ -91,5 +91,21 @@
     "n_train": 8000,
     "n_test": 25000,
     "infer_ms_per_sample": 68.9
+  },
+  "fullft_len256": {
+    "macro_f1": 0.9385,
+    "train_time_min": 40.8,
+    "mem_gb": 5.9,
+    "infer_ms_per_sample": 32.9,
+    "n_train": 8000
+  },
+  "lora_r16_len512": {
+    "macro_f1": 0.929,
+    "train_time_min": 62.0,
+    "mem_gb": 3.4,
+    "infer_ms_per_sample": 76.7,
+    "n_train": 8000,
+    "trainable_params": 2164480,
+    "total_params": 496199040
   }
 }
