@@ -52,5 +52,44 @@
     "sec_per_sample": 0.141,
     "memory_gb": 1.2,
     "n_test": 500
+  },
+  "learning_curve_qwen0.5b": {
+    "500": {
+      "accuracy": 0.868,
+      "macro_f1": 0.8679,
+      "train_time_min": 4.3,
+      "n_train": 500
+    },
+    "1000": {
+      "accuracy": 0.9105,
+      "macro_f1": 0.9105,
+      "train_time_min": 8.6,
+      "n_train": 1000
+    },
+    "2000": {
+      "accuracy": 0.9355,
+      "macro_f1": 0.9355,
+      "train_time_min": 17.2,
+      "n_train": 2000
+    },
+    "4000": {
+      "accuracy": 0.946,
+      "macro_f1": 0.946,
+      "train_time_min": 34.6,
+      "n_train": 4000
+    },
+    "8000": {
+      "accuracy": 0.9535,
+      "macro_f1": 0.9535,
+      "train_time_min": 69.6,
+      "n_train": 8000
+    }
+  },
+  "finetuned_qwen0.5b_full_test": {
+    "accuracy": 0.9492,
+    "macro_f1": 0.9492,
+    "n_train": 8000,
+    "n_test": 25000,
+    "infer_ms_per_sample": 68.9
   }
 }
